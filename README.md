@@ -40,6 +40,33 @@ not real-time navigation, and emphasizes a fraction of what `gnss-qc` offers:
   vertical TEC at the pierce points (IONEX), lines of sight
 - File operations: filegen, merge, split, tbin, cbin, diff
 
+<div align="center">
+    <p>
+        <br>RTK SPP on static ROVER using professional static reference point</br>
+    </p>
+    <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/static.png>
+        <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/static.png alt="Plot">
+    </a>
+</div>
+
+<div align="center">
+    <p>
+        <br>Sky plot, signal trajectories and Ionosphere Pierce Points (IPP) reconstructed from raw signal sampling</br>
+    </p>
+    <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/sky.png>
+        <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/sky.png alt="Plot">
+    </a>
+</div>
+
+<div align="center">
+    <p>
+        <br>TEC projection, from either professionnal IONEX files or IONEX files synthesized from ou framework</br>
+    </p>
+    <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/tec.png>
+        <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/tec.png alt="Plot">
+    </a>
+</div>
+
 ## Install
 
 ```bash
