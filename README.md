@@ -42,7 +42,7 @@ not real-time navigation, and emphasizes a fraction of what `gnss-qc` offers:
 
 <div align="center">
     <p>
-        <br>RTK SPP on static ROVER using professional static reference point</br>
+        <br>RTK+PPP on static ROVER using professional (IGS) static reference point</br>
     </p>
     <a href=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/static.png>
         <img src=https://github.com/nav-solutions/rinex-cli/blob/main/plots/front-page/static.png alt="Plot">
