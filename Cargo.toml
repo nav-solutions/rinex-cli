@@ -1,6 +1,6 @@
 [package]
 name = "rinex-cli"
-version = "0.15.0"
+version = "0.16.0"
 license = "MPL-2.0"
 authors = ["Guillaume W. Bres <guillaume.bressaix@gmail.com>"]
 description = "GNSS data post processing and quality control, powered by GNSS-Qc"
@@ -41,7 +41,7 @@ embed_ephem = ["navigation", "gnss-qc/embed_ephem"]
 pdf = ["dep:typst-as-lib", "dep:typst-pdf", "dep:typst-layout"]
 
 [dependencies.rinex]
-version = "0.25.0-alpha"
+version = "0.25.0-beta"
 features = [
     "obs",
     "meteo",
@@ -66,7 +66,7 @@ log = "0.4"
 walkdir = "2.4"
 env_logger = "0.11"
 thiserror = "2"
-itertools = "0.14"
+itertools = "0.16"
 maud = "0.26"
 serde_json = "1"
 cggtts = { version = "4", optional = true }
@@ -76,10 +76,7 @@ clap = { version = "4.4", features = ["derive", "color", "env", "wrap_help"] }
 hifitime = { version = "4", features = ["serde", "std"] }
 typst-pdf = { version = "0.15", optional = true }
 typst-layout = { version = "0.15", optional = true }
-
-sp3 = { version = "1.5", features = ["qc", "processing", "flate2"] }
-
+sp3 = { version = "1", features = ["qc", "processing", "flate2"] }
 ionex = { version = "0.2", optional = true, default-features = false, features = ["flate2"] }
-
 gnss-qc-traits = { version = "0.6", features = ["processing"] }
-gnss-qc = { version = "0.8", default-features = false, features = ["sp3", "flate2", "serde", "log"] }
+gnss-qc = { version = "0.10", default-features = false, features = ["sp3", "flate2", "serde", "log"] }
